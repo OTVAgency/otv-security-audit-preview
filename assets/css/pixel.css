@@ -250,3 +250,21 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--otv-focus);outl
     flex-basis: 44%;
   }
 }
+
+.security-audit-hero .offer-hero-inner {
+  display: grid;
+  gap: 24px;
+}
+
+.security-audit-hero picture img {
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 760px) {
+  .security-audit-hero .offer-hero-inner {
+    grid-template-columns: minmax(320px, 1fr) minmax(280px, 520px);
+    gap: 40px;
+    align-items: center;
+  }
+}
